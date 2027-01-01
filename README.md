@@ -19,47 +19,6 @@
 
 </div>
 
-## English
-
-TunnelSaz carries your users' traffic from one server to another. You build and watch the tunnels from your browser, and they stay up if the panel goes down for a while.
-
-- **Tunnel Finder** builds the possible tunnels between two servers, tests them one by one and suggests the best.
-- **Automatic backup route** moves users to the next healthy tunnel when one goes down, and **load balancing** spreads them over several. ★
-- **Tunnel chain** sends traffic through up to 5 servers in a row. ★
-- **Alerts and backups** arrive in your own Telegram bot. ★
-- **Port forwarding** and live traffic charts are in every plan.
-
-<div align="center"><img src="https://azavaxhuman.github.io/TunnelSaz-Docs/readme/panel.webp" width="760" alt="Tunnel Finder in the TunnelSaz panel"></div>
-
-### Install
-
-On a fresh server, as `root`. Run it again later to update.
-
-```bash
-bash <(curl -fsSL https://github.com/azavaxhuman/TunnelSaz/releases/latest/download/get.sh)
-```
-
-1. Open the `Panel address` it prints and sign in.
-2. Get your free license from [@Tunnelsazbot](https://t.me/Tunnelsazbot).
-3. In "Servers", add your second server and run the command the panel gives you on it.
-4. Press "Create tunnel", or let Tunnel Finder choose.
-
-### Engines
-
-| How it gets through | Engines |
-| --- | --- |
-| Reverse: the foreign server connects to the Iran server | [Rathole](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/rathole/), [Rathole Plus](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/rathole-plus/)&nbsp;★&lrm;, [Backhaul](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/backhaul/), [Frp](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/frp/) |
-| Direct or reverse, can look like web traffic | [Shift Tunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/shift-tunnel/)&nbsp;★&lrm;, [Xray](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/xray/)&nbsp;★&lrm;, [GOST](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/gost/) |
-| Direct, over WebSocket, TLS or one encrypted TCP connection | [Chisel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/chisel/)&nbsp;★&lrm;, [Wstunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wstunnel/), [WatTunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wattunnel/)&nbsp;★&lrm;, [WaterWall](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/waterwall/)&nbsp;★&lrm; |
-| Direct, over UDP | [Hysteria 2](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/hysteria/)&nbsp;★&lrm;, [WireGuard](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wireguard/)&nbsp;★&lrm;, [AmneziaWG](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/amneziawg/)&nbsp;★&lrm; |
-| Inside DNS queries, for when little else gets through | [DNSTT](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/dnstt/), [MasterDnsVPN](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/masterdnsvpn/)&nbsp;★&lrm;, [Slipstream](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/slipstream/)&nbsp;★&lrm; |
-| Ping, raw IP and fake TCP packets | [IPX](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/ipx/)&nbsp;★&lrm;, [PingTunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/pingtunnel/), [Phantun](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/phantun/), [Paqet](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/paqet/), [Paqet Plus](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/paqet/)&nbsp;★&lrm; |
-| Linux's own kernel, light and without encryption | [Kernel Link](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/kernel-link/), [Kernel Forward](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/kernel-forward/) |
-
-★ is in the Pro and Plus plans, the rest is free. [Compare the plans](https://azavaxhuman.github.io/TunnelSaz-Docs/en/plans/)
-
-<div dir="rtl">
-
 ## فارسی
 
 تانل‌ساز ترافیک کاربران را از یک سرور به سرور دیگر می‌رساند. تانل‌ها را از مرورگر می‌سازید و وضعیتشان را همان‌جا می‌بینید. اگر پنل مدتی از دسترس خارج شود، تانل‌ها قطع نمی‌شوند.
@@ -115,3 +74,46 @@ The installer and the panel show these. If yours differ, stop.<br>
 | Node · نود | `72c0 e37a fb49 84fa ffa5` |
 
 </details>
+
+
+## English
+
+TunnelSaz carries your users' traffic from one server to another. You build and watch the tunnels from your browser, and they stay up if the panel goes down for a while.
+
+- **Tunnel Finder** builds the possible tunnels between two servers, tests them one by one and suggests the best.
+- **Automatic backup route** moves users to the next healthy tunnel when one goes down, and **load balancing** spreads them over several. ★
+- **Tunnel chain** sends traffic through up to 5 servers in a row. ★
+- **Alerts and backups** arrive in your own Telegram bot. ★
+- **Port forwarding** and live traffic charts are in every plan.
+
+<div align="center"><img src="https://azavaxhuman.github.io/TunnelSaz-Docs/readme/panel.webp" width="760" alt="Tunnel Finder in the TunnelSaz panel"></div>
+
+### Install
+
+On a fresh server, as `root`. Run it again later to update.
+
+```bash
+bash <(curl -fsSL https://github.com/azavaxhuman/TunnelSaz/releases/latest/download/get.sh)
+```
+
+1. Open the `Panel address` it prints and sign in.
+2. Get your free license from [@Tunnelsazbot](https://t.me/Tunnelsazbot).
+3. In "Servers", add your second server and run the command the panel gives you on it.
+4. Press "Create tunnel", or let Tunnel Finder choose.
+
+### Engines
+
+| How it gets through | Engines |
+| --- | --- |
+| Reverse: the foreign server connects to the Iran server | [Rathole](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/rathole/), [Rathole Plus](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/rathole-plus/)&nbsp;★&lrm;, [Backhaul](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/backhaul/), [Frp](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/frp/) |
+| Direct or reverse, can look like web traffic | [Shift Tunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/shift-tunnel/)&nbsp;★&lrm;, [Xray](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/xray/)&nbsp;★&lrm;, [GOST](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/gost/) |
+| Direct, over WebSocket, TLS or one encrypted TCP connection | [Chisel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/chisel/)&nbsp;★&lrm;, [Wstunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wstunnel/), [WatTunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wattunnel/)&nbsp;★&lrm;, [WaterWall](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/waterwall/)&nbsp;★&lrm; |
+| Direct, over UDP | [Hysteria 2](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/hysteria/)&nbsp;★&lrm;, [WireGuard](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/wireguard/)&nbsp;★&lrm;, [AmneziaWG](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/amneziawg/)&nbsp;★&lrm; |
+| Inside DNS queries, for when little else gets through | [DNSTT](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/dnstt/), [MasterDnsVPN](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/masterdnsvpn/)&nbsp;★&lrm;, [Slipstream](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/slipstream/)&nbsp;★&lrm; |
+| Ping, raw IP and fake TCP packets | [IPX](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/ipx/)&nbsp;★&lrm;, [PingTunnel](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/pingtunnel/), [Phantun](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/phantun/), [Paqet](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/paqet/), [Paqet Plus](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/paqet/)&nbsp;★&lrm; |
+| Linux's own kernel, light and without encryption | [Kernel Link](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/kernel-link/), [Kernel Forward](https://azavaxhuman.github.io/TunnelSaz-Docs/en/engine-guides/kernel-forward/) |
+
+★ is in the Pro and Plus plans, the rest is free. [Compare the plans](https://azavaxhuman.github.io/TunnelSaz-Docs/en/plans/)
+
+<div dir="rtl">
+
